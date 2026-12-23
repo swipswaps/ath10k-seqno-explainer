@@ -1,0 +1,12 @@
+node_modules/
+dist/
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/backups/
+__pycache__/
+*.pyc
+.bak.*
+*.tmp.*
+build.log
+failures.txt
