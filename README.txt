@@ -16,3 +16,7 @@ locally or allow insecure localhost in browser settings.
 Builder env knobs:
   FAIL_FAST=1   abort on first critical failure
   WORK_DIR=...  override ${HOME}/projects/ath10k-seqno-explainer
+
+Docker rootless (Fedora, if daemon not running):
+  dockerd-rootless-setuptool.sh install
+  systemctl --user start docker

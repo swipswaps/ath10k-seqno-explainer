@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import * as d3 from 'd3';
 
-const STORAGE_KEY = 'ath10k_explainer_outbox_v8';
+const STORAGE_KEY = 'ath10k_explainer_outbox_v9';
 const BACKEND_URL = 'http://127.0.0.1:8000';
 
 export default function App() {
