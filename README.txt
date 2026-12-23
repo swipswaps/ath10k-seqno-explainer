@@ -20,3 +20,9 @@ Builder env knobs:
 Docker rootless (Fedora, if daemon not running):
   dockerd-rootless-setuptool.sh install
   systemctl --user start docker
+
+Pages readiness:
+  The builder polls the GitHub Actions workflow run that deploys Pages
+  (filtered by head_sha == local HEAD, workflow path contains "pages").
+  It does NOT poll /pages/builds/latest, which is only populated for the
+  legacy Jekyll pipeline and stays empty for build_type=workflow deploys.
