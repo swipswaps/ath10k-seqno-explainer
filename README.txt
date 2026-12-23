@@ -12,3 +12,7 @@ Dual-plane architecture:
 
 Mixed content: HTTPS Pages cannot fetch http://127.0.0.1. Run npm run dev
 locally or allow insecure localhost in browser settings.
+
+Builder env knobs:
+  FAIL_FAST=1   abort on first critical failure
+  WORK_DIR=...  override ${HOME}/projects/ath10k-seqno-explainer
