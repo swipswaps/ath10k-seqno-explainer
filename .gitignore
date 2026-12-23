@@ -6,7 +6,7 @@ data/*.db-shm
 data/backups/
 __pycache__/
 *.pyc
-.bak.*
+*.bak.*
 *.tmp.*
 build.log
 failures.txt
